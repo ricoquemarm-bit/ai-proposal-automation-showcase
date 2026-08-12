@@ -1,0 +1,1 @@
+{"name":"ai-proposal-automation-showcase","private":true,"scripts":{"validate":"node scripts/validate.mjs"}}
