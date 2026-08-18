@@ -1,5 +1,7 @@
 # AI Proposal Automation
 
+![Exact workflow shown on Rico Integration](docs/portfolio-preview.png)
+
 > Public case study for a human-in-the-loop n8n system that converts meeting context into structured requirements, proposal drafts, internal review, approved delivery, and CRM activity.
 
 ![n8n](https://img.shields.io/badge/n8n-Automation-FF6D5A?logo=n8n&logoColor=white) ![AI](https://img.shields.io/badge/AI-Structured_Drafting-412991) ![Timezone](https://img.shields.io/badge/Timezone-America%2FNew__York-12366D)
